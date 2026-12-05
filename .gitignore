@@ -1,0 +1,17 @@
+node_modules
+dist
+dist.zip
+
+# Claude Code
+CLAUDE.md
+.claude/
+
+# Other
+.env
+.env.*
+*.log
+.DS_Store
+Thumbs.db
+
+# Design export
+code.html
